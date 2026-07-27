@@ -1,0 +1,5 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for my_own_role
+create_file_path: /tmp/test.txt
+create_file_content: Hi there

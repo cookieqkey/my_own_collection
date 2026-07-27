@@ -1,0 +1,7 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for my_own_role
+- name: Create file
+  my_own_module:
+    path: "{{ create_file_path }}"
+    content: "{{ create_file_content }}"
